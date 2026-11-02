@@ -1,0 +1,145 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://aimlapi.com/ai-ml-api-pricing
+sources:
+- https://aimlapi.com/ai-ml-api-pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: developer-api
+pricing_basis: per-call
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Large model-by-model price table (844 models) with per-1M-token, per-image/megapixel, per-second
+  video and per-character audio rates; a free playground tier and volume discounts are mentioned without
+  figures. Only a representative sample of rows captured in plans.
+plan_count: 8
+currency: USD
+plans:
+- name: Claude 4.5 Sonnet (input)
+  price_text: $3
+  price: 3
+  currency: USD
+  period: per-use
+  unit: per 1M tokens input
+- name: Claude 4.5 Sonnet (output)
+  price_text: $15
+  price: 15
+  currency: USD
+  period: per-use
+  unit: per 1M tokens output
+- name: GPT-5 (input)
+  price_text: $1.25
+  price: 1.25
+  currency: USD
+  period: per-use
+  unit: per 1M tokens input
+- name: GPT-5 (output)
+  price_text: $10
+  price: 10
+  currency: USD
+  period: per-use
+  unit: per 1M tokens output
+- name: Flux Schnell (image)
+  price_text: $0.003 per Megapixel (variable)
+  price: 0.003
+  currency: USD
+  period: per-use
+  unit: per megapixel
+- name: Nano Banana Pro (image)
+  price_text: $0.25 Per/gen
+  price: 0.25
+  currency: USD
+  period: per-use
+  unit: per generation
+- name: Sora 2 (video)
+  price_text: $0.13 Per/sec (variable)
+  price: 0.13
+  currency: USD
+  period: per-use
+  unit: per second
+- name: Text Embedding 3 Small
+  price_text: $0.02
+  price: 0.02
+  currency: USD
+  period: per-use
+  unit: per 1M tokens
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - hybrid
+  - subscription
+  units:
+  - compute
+  - token
+  plans:
+  - name: Claude 4.5 Sonnet (input)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - token
+    periods:
+    - other
+  - name: Claude 4.5 Sonnet (output)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - token
+    periods:
+    - other
+  - name: GPT-5 (input)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - token
+    periods:
+    - other
+  - name: GPT-5 (output)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - token
+    periods:
+    - other
+  - name: Flux Schnell (image)
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Nano Banana Pro (image)
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Sora 2 (video)
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - compute
+    periods:
+    - other
+  - name: Text Embedding 3 Small
+    access: other
+    model: hybrid
+    model_how: derived
+    units:
+    - token
+    periods:
+    - other
