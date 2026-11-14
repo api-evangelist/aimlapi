@@ -11,6 +11,12 @@ artifacts:
   capabilities/aimlapi-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/aimlapi-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -86,8 +92,14 @@ artifacts:
   conventions/aimlapi-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/aimlapi-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/aimlapi-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/aimlapi-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/aimlapi-problem-types.yml:
     method: searched
@@ -120,6 +132,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -176,7 +194,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -243,6 +261,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/aimlapi-lifecycle.yml:
@@ -325,14 +346,32 @@ artifacts:
   openapi/aimlapi-wip-completions-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/aimlapi-batches-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/aimlapi-generate-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/aimlapi-inference-overlay.yaml:
     method: generated
+    evidence: declared in the artifact
+  overlays/aimlapi-responses-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/aimlapi-stt-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
+  overlays/aimlapi-video-api-certification-overlay.yaml:
+    method: derived
     evidence: declared in the artifact
   packages/aimlapi-packages.yml:
     method: searched
     evidence: declared in the artifact
   plans/aimlapi-plans-pricing.yml:
     method: searched
+    evidence: declared in the artifact
+  privacy/aimlapi-privacy-policy.yml:
+    method: harvested
     evidence: declared in the artifact
   rate-limits/aimlapi-rate-limits.yml:
     method: unknown
@@ -366,6 +405,9 @@ artifacts:
     evidence: declared in the artifact
   sla/aimlapi-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/aimlapi-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/aimlapi-vocabulary.yaml:
     method: unknown
