@@ -152,6 +152,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -206,7 +209,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -260,21 +263,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -285,6 +273,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/aimlapi-lifecycle.yml:
@@ -302,6 +293,9 @@ artifacts:
   mcp/aimlapi-tool-crosswalk.yml:
     method: derived
     evidence: declared in the artifact
+  open-source/aimlapi-open-source.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/_original/aimlapi-inference-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
